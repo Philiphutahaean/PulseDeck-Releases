@@ -36,6 +36,15 @@
 
 ---
 
+## Catatan Pembaruan Terbaru (`v1.0.0`)
+* **Interactive Windows Uninstaller:** Uninstall dari Control Panel / Installed Apps kini menampilkan dialog konfirmasi, pilihan hapus bersih data & lisensi 100%, serta otomatis menghapus tuntas folder instalasi tanpa sisa.
+* **Deteksi Setup Akurat:** Installer memeriksa status instalasi Windows secara akurat (tidak lagi salah mendeteksi update setelah uninstall).
+* **Minimize-to-Tray:** Menutup jendela Studio (`X`) menyembunyikan aplikasi ke System Tray sehingga kontrol HP & soundboard tetap aktif di latar belakang.
+* **Perbaikan Koneksi HP/USB & Mobile UX:** Koneksi WebSocket Wi-Fi/USB stabil, tab Deck & Mixer terpisah penuh, tombol Putar Landscape (`↻`), serta Mode Penuh/Zen untuk iPhone & Android.
+* **Logo Baru & Ikon Tajam:** Logo geometris baru yang konsisten di aplikasi, Desktop shortcut, dan Taskbar Windows.
+
+---
+
 ## Lisensi & Kontak
 Ingin upgrade ke **PulseDeck Pro** (sekali bayar untuk selamanya)? Hubungi langsung kreatornya:
 * **TikTok:** [@lillpzz](https://www.tiktok.com/@lillpzz)
